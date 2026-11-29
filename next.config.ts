@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  // Every URL in the content, canonicals and schema ends in a slash.
+  trailingSlash: true,
   turbopack: {
     rules: {
       "*.css": {
