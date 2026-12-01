@@ -1000,7 +1000,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Everyday from" />
+          <HoursContact lead="Available" />
         </Block>
 
         <Block title="Packing Tips & Moving Preparation Guide">

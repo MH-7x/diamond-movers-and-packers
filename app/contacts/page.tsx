@@ -610,7 +610,7 @@ export default function Page({ searchParams }: PageProps<"/contacts">) {
               building or community; DEWA or SEWA connection and disconnection
               fees; storage if your dates do not line up.
             </p>
-            <HoursContact lead="Open daily" note="Enquiries answered 24/7" />
+            <HoursContact lead="Available" note="Enquiries answered 24/7" />
           </div>
         </section>
       </main>

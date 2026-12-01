@@ -1,54 +1,55 @@
 // JSON-LD from diamond/movers-and-packers-in-al-majaz-sharjah.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-majaz-sharjah/#webpage",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-majaz-sharjah/",
+    "@id": `${site.url}/movers-and-packers-in-al-majaz-sharjah/#webpage`,
+    "url": `${site.url}/movers-and-packers-in-al-majaz-sharjah/`,
     "name": "Movers and Packers in Al Majaz Sharjah | Diamond",
     "description": "Need movers and packers in Al Majaz Sharjah? We handle tower lift bookings, NOCs and apartment moves across Al Majaz 1, 2 and 3. Get a free quote.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/movers-in-al-majaz-sharjah.webp"
+      "url": `${site.url}/images/movers-in-al-majaz-sharjah.webp`
     },
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-majaz-sharjah/#breadcrumb"
+      "@id": `${site.url}/movers-and-packers-in-al-majaz-sharjah/#breadcrumb`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29"
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02"
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-majaz-sharjah/#breadcrumb",
+    "@id": `${site.url}/movers-and-packers-in-al-majaz-sharjah/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Areas We Serve",
-        "item": "https://diamondmoversandpackers.ae/areas-we-serve/"
+        "item": `${site.url}/areas-we-serve/`
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Movers and Packers in Sharjah",
-        "item": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/"
+        "item": `${site.url}/movers-and-packers-in-sharjah/`
       },
       {
         "@type": "ListItem",
@@ -60,13 +61,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-majaz-sharjah/#service",
+    "@id": `${site.url}/movers-and-packers-in-al-majaz-sharjah/#service`,
     "name": "Movers and Packers in Al Majaz, Sharjah",
     "serviceType": "Moving and packing services",
     "description": "Apartment, office and furniture moving in Al Majaz, Sharjah, including service lift booking, building NOC coordination and packing for high-rise towers across Al Majaz 1, 2 and 3.",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-majaz-sharjah/",
+    "url": `${site.url}/movers-and-packers-in-al-majaz-sharjah/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "Place",
@@ -132,7 +133,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-majaz-sharjah/#faq",
+    "@id": `${site.url}/movers-and-packers-in-al-majaz-sharjah/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

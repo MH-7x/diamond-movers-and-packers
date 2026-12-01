@@ -911,7 +911,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Everyday from" />
+          <HoursContact lead="Available" />
         </Block>
 
         <Block title="Apartment Moving Tips & Checklist">

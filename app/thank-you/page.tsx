@@ -24,7 +24,7 @@ export default function ThankYou() {
           </a>
           .
         </p>
-        <CtaBand className="mt-6" />
+        <CtaBand trust={false} className="mt-6" />
         <a href="/" className="link mt-4">
           Back to the homepage
         </a>

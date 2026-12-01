@@ -932,7 +932,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Everyday from" />
+          <HoursContact lead="Available" />
         </Block>
 
         <Block title="Furniture Moving Tips & Guides">

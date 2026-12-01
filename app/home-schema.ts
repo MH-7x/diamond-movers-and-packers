@@ -1,35 +1,36 @@
 // JSON-LD for the homepage, copied from diamond/homepage.md.
 // FAQ names and answers must stay identical to the visible FAQ text in page.tsx.
 // Update the two dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const homeWebPage = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://diamondmoversandpackers.ae/#webpage",
-  "url": "https://diamondmoversandpackers.ae/",
+  "@id": `${site.url}/#webpage`,
+  "url": `${site.url}/`,
   "name": "Movers and Packers in Dubai | Diamond Movers & Packers",
   "description": "Looking for movers and packers in Dubai? Diamond Movers offers expert packing, house moving and office relocation at honest, written prices.",
   "isPartOf": {
-    "@id": "https://diamondmoversandpackers.ae/#website"
+    "@id": `${site.url}/#website`
   },
   "about": {
-    "@id": "https://diamondmoversandpackers.ae/#organization"
+    "@id": `${site.url}/#organization`
   },
   "primaryImageOfPage": {
     "@type": "ImageObject",
-    "url": "https://diamondmoversandpackers.ae/images/diamond-movers-and-packers-og-default.webp",
+    "url": `${site.url}/images/diamond-movers-and-packers-og-default.webp`,
     "width": 1200,
     "height": 630
   },
   "inLanguage": "en",
-  "datePublished": "2026-11-29",
-  "dateModified": "2026-11-29"
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02"
 };
 
 export const homeFaq = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://diamondmoversandpackers.ae/#faq",
+  "@id": `${site.url}/#faq`,
   "mainEntity": [
     {
       "@type": "Question",

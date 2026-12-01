@@ -1,54 +1,55 @@
 // JSON-LD from diamond/movers-and-packers-in-university-city-sharjah.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-university-city-sharjah/#webpage",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-university-city-sharjah/",
+    "@id": `${site.url}/movers-and-packers-in-university-city-sharjah/#webpage`,
+    "url": `${site.url}/movers-and-packers-in-university-city-sharjah/`,
     "name": "Movers in University City Sharjah | Diamond Movers",
     "description": "Student and faculty movers in University City Sharjah. Dorm move-ins, single rooms, summer storage and family relocations. From AED 140.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/movers-in-university-city-sharjah.webp"
+      "url": `${site.url}/images/movers-in-university-city-sharjah.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-university-city-sharjah/#breadcrumb"
+      "@id": `${site.url}/movers-and-packers-in-university-city-sharjah/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-university-city-sharjah/#breadcrumb",
+    "@id": `${site.url}/movers-and-packers-in-university-city-sharjah/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Areas We Serve",
-        "item": "https://diamondmoversandpackers.ae/areas-we-serve/"
+        "item": `${site.url}/areas-we-serve/`
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Movers and Packers in Sharjah",
-        "item": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/"
+        "item": `${site.url}/movers-and-packers-in-sharjah/`
       },
       {
         "@type": "ListItem",
@@ -60,13 +61,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-university-city-sharjah/#service",
+    "@id": `${site.url}/movers-and-packers-in-university-city-sharjah/#service`,
     "name": "Movers and Packers in University City, Sharjah",
     "serviceType": "Moving and packing services",
     "description": "Student, faculty and family moving in University City, Sharjah, covering dormitory and purpose-built accommodation move-ins, single room shifting, summer storage between semesters and staff apartment relocations.",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-university-city-sharjah/",
+    "url": `${site.url}/movers-and-packers-in-university-city-sharjah/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "Place",
@@ -132,7 +133,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-university-city-sharjah/#faq",
+    "@id": `${site.url}/movers-and-packers-in-university-city-sharjah/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

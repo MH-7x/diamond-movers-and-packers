@@ -11,10 +11,10 @@ type Props = {
   image?: { src: string; alt: string; ratio: string };
 };
 
-/** Dark hero for inner pages: copy on the left, photo on the right. */
+/** Light hero for inner pages: copy on the left, photo on the right. */
 export function PageHero({ crumbs, title, children, image }: Props) {
   return (
-    <div className="bg-black text-white [--focus:var(--color-accent)]">
+    <div className="area-hero">
       <div className="wrap pb-12">
         <Breadcrumbs items={crumbs} />
         <div className={`grid items-start gap-x-12 gap-y-6 pt-3 ${image ? "lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)]" : ""}`}>

@@ -1,6 +1,5 @@
 import { telUrl, whatsappUrl } from "@/lib/links";
 import { Icon } from "./Icon";
-import { TrustLine } from "./TrustLine";
 
 /**
  * The "Contact Us Today" list that closes service pages. The email item points
@@ -34,7 +33,6 @@ export function ContactActions() {
         </li>
         <li className="font-semibold sm:col-span-2">Serving Customers Across Dubai and the UAE</li>
       </ul>
-      <TrustLine className="mt-3" />
     </>
   );
 }

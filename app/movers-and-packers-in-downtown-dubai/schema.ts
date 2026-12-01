@@ -1,48 +1,49 @@
 // JSON-LD from diamond/movers-and-packers-in-downtown-dubai.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-downtown-dubai/#webpage",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-downtown-dubai/",
+    "@id": `${site.url}/movers-and-packers-in-downtown-dubai/#webpage`,
+    "url": `${site.url}/movers-and-packers-in-downtown-dubai/`,
     "name": "Movers and Packers in Downtown Dubai | Diamond",
     "description": "Movers and packers in Downtown Dubai. Burj Khalifa district tower moves with lift slots and permits handled. Fixed written quote, 055 8472004.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/movers-in-downtown-dubai.webp"
+      "url": `${site.url}/images/movers-in-downtown-dubai.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-downtown-dubai/#breadcrumb"
+      "@id": `${site.url}/movers-and-packers-in-downtown-dubai/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-downtown-dubai/#breadcrumb",
+    "@id": `${site.url}/movers-and-packers-in-downtown-dubai/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Areas We Serve",
-        "item": "https://diamondmoversandpackers.ae/areas-we-serve/"
+        "item": `${site.url}/areas-we-serve/`
       },
       {
         "@type": "ListItem",
@@ -54,13 +55,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-downtown-dubai/#service",
+    "@id": `${site.url}/movers-and-packers-in-downtown-dubai/#service`,
     "name": "Movers and Packers in Downtown Dubai",
     "serviceType": "Moving and packing services",
     "description": "Apartment and office moving in Downtown Dubai, including the Burj Khalifa district and Sheikh Mohammed Bin Rashid Boulevard towers, with lift booking and permit coordination.",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-downtown-dubai/",
+    "url": `${site.url}/movers-and-packers-in-downtown-dubai/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "Place",
@@ -126,7 +127,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-downtown-dubai/#faq",
+    "@id": `${site.url}/movers-and-packers-in-downtown-dubai/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

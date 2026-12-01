@@ -2,7 +2,7 @@ import { imageExists } from "./images";
 import { mapsCidUrl, mapsPlaceUrl } from "./links";
 import { site } from "./site-config";
 
-const LOGO_FILE = "diamond-movers-and-packers-logo.webp";
+const LOGO_FILE = "logo.svg";
 
 const address = {
   "@type": "PostalAddress",

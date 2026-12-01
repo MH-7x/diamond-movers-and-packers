@@ -1,48 +1,49 @@
 // JSON-LD from diamond/movers-and-packers-in-sharjah.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/#webpage",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/",
+    "@id": `${site.url}/movers-and-packers-in-sharjah/#webpage`,
+    "url": `${site.url}/movers-and-packers-in-sharjah/`,
     "name": "Movers and Packers in Sharjah | Diamond Movers",
     "description": "Movers and packers in Sharjah based in Al Naba'a. NOCs, lift bookings and daily Dubai runs handled. Fixed written quote, call 055 8472004.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/movers-in-sharjah-emirate.webp"
+      "url": `${site.url}/images/movers-in-sharjah-emirate.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/#breadcrumb"
+      "@id": `${site.url}/movers-and-packers-in-sharjah/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/#breadcrumb",
+    "@id": `${site.url}/movers-and-packers-in-sharjah/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Areas We Serve",
-        "item": "https://diamondmoversandpackers.ae/areas-we-serve/"
+        "item": `${site.url}/areas-we-serve/`
       },
       {
         "@type": "ListItem",
@@ -54,13 +55,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/#service",
+    "@id": `${site.url}/movers-and-packers-in-sharjah/#service`,
     "name": "Movers and Packers in Sharjah",
     "serviceType": "Moving and packing services",
     "description": "Home, villa, apartment and office moving in Sharjah, including packing, furniture dismantling and reassembly, storage and inter-emirate relocation across the UAE.",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/",
+    "url": `${site.url}/movers-and-packers-in-sharjah/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "City",
@@ -129,7 +130,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/#faq",
+    "@id": `${site.url}/movers-and-packers-in-sharjah/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

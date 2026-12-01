@@ -1,48 +1,49 @@
 // JSON-LD copied from diamond/office-movers-in-dubai.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/office-movers-in-dubai/#webpage",
-    "url": "https://diamondmoversandpackers.ae/office-movers-in-dubai/",
+    "@id": `${site.url}/office-movers-in-dubai/#webpage`,
+    "url": `${site.url}/office-movers-in-dubai/`,
     "name": "Office Movers in Dubai | Diamond Movers and Packers",
     "description": "Office movers in Dubai for businesses of any size. Evening and weekend moves, IT handled carefully, fixed written quote. Call 055 8472004.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/office-movers-dubai.webp"
+      "url": `${site.url}/images/office-movers-dubai.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/office-movers-in-dubai/#breadcrumb"
+      "@id": `${site.url}/office-movers-in-dubai/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/office-movers-in-dubai/#breadcrumb",
+    "@id": `${site.url}/office-movers-in-dubai/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Services",
-        "item": "https://diamondmoversandpackers.ae/services/"
+        "item": `${site.url}/services/`
       },
       {
         "@type": "ListItem",
@@ -54,13 +55,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/office-movers-in-dubai/#service",
+    "@id": `${site.url}/office-movers-in-dubai/#service`,
     "name": "Office Movers in Dubai",
     "serviceType": "Office and commercial relocation",
     "description": "Office and commercial relocation in Dubai, including workstations, IT equipment, filing and records, evening and weekend scheduling, and building access coordination to minimise business downtime.",
-    "url": "https://diamondmoversandpackers.ae/office-movers-in-dubai/",
+    "url": `${site.url}/office-movers-in-dubai/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "City",
@@ -122,7 +123,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/office-movers-in-dubai/#faq",
+    "@id": `${site.url}/office-movers-in-dubai/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

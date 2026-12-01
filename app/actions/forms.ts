@@ -4,7 +4,6 @@ import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import {
   DRAFT_COOKIE,
-  fieldLabels,
   formFields,
   maxLength,
   validate,
@@ -12,6 +11,7 @@ import {
   type FormName,
   type Values,
 } from "@/lib/forms";
+import { leadHtml, leadText } from "@/lib/email";
 import { isRateLimited } from "@/lib/rate-limit";
 import { site } from "@/lib/site-config";
 
@@ -42,7 +42,7 @@ async function sendBack(returnTo: string, form: FormName, draft: Draft): Promise
 }
 
 async function deliver(form: FormName, values: Values): Promise<boolean> {
-  const text = formFields[form].map((field) => `${fieldLabels[field]}: ${values[field] || "-"}`).join("\n");
+  const text = leadText(form, values);
 
   const key = process.env.RESEND_API_KEY;
   if (!key) {
@@ -59,6 +59,7 @@ async function deliver(form: FormName, values: Values): Promise<boolean> {
         from: process.env.RESEND_FROM ?? "Website forms <onboarding@resend.dev>",
         to: [site.email],
         subject: subjects[form],
+        html: leadHtml(form, values),
         text,
       }),
     });

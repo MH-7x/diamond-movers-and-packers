@@ -83,7 +83,7 @@ export default function Page({ searchParams }: PageProps<"/areas-we-serve">) {
               quote.
             </p>
           </blockquote>
-          <CtaBand label="Get a Free Moving Quote" />
+          <CtaBand trust={false} label="Get a Free Moving Quote" />
         </PageHero>
 
         <div className="flow">

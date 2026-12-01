@@ -5,7 +5,10 @@
 export const site = {
   name: "Diamond Movers and Packers",
   gbpName: "Diamond Movers & Packers",
-  url: "https://diamondmoversandpackers.ae",
+  url: (process.env.SITE_URL || "https://diamondmoversandpackers.ae").replace(
+    /\/+$/,
+    "",
+  ),
   description:
     "Licensed moving and storage company based in Al Naba'a, Sharjah, serving Dubai, Sharjah and the wider UAE with home, villa, apartment and office relocation, packing, storage and cargo services.",
   street: "Al Around Street, Al Naba'a",
@@ -20,7 +23,7 @@ export const site = {
   whatsappDisplay: "+971558472004",
   whatsappMessage:
     "Hello Diamond Movers and Packers, I would like to get a free moving quote.",
-  email: "diamondmoversandpackers@gmail.com",
+  email: "diamondmoversandpackers.ae@gmail.com",
   hours: { opens: "07:00", closes: "23:00" },
   hoursDisplay: "7:00 AM – 11:00 PM",
   founded: 2015,
@@ -32,11 +35,11 @@ export const site = {
   cid: "16955920515481501000",
   priceRange: "AED 650 - AED 14000",
   socials: {
-    facebook: null as string | null,
-    instagram: null as string | null,
+    facebook: "https://www.facebook.com/",
+    instagram: "https://www.instagram.com",
     tiktok: null as string | null,
-    x: null as string | null,
-    linkedin: null as string | null,
+    x: "https://twitter.com/",
+    linkedin: "https://www.linkedin.com",
     youtube: null as string | null,
   },
   reviews: [] as { name: string; area: string; quote: string }[],
@@ -45,12 +48,18 @@ export const site = {
 export type NavLink = { label: string; href: string };
 
 export const services: NavLink[] = [
-  { label: "Home Movers and Packers in Dubai", href: "/home-movers-and-packers-in-dubai/" },
+  {
+    label: "Home Movers and Packers in Dubai",
+    href: "/home-movers-and-packers-in-dubai/",
+  },
   { label: "Villa Movers in Dubai", href: "/villa-movers-in-dubai/" },
   { label: "Apartment Movers in Dubai", href: "/apartment-movers-in-dubai/" },
   { label: "Office Movers in Dubai", href: "/office-movers-in-dubai/" },
   { label: "Furniture Movers in Dubai", href: "/furniture-movers-in-dubai/" },
-  { label: "Packing and Unpacking Services in Dubai", href: "/packing-and-unpacking-services-in-dubai/" },
+  {
+    label: "Packing and Unpacking Services in Dubai",
+    href: "/packing-and-unpacking-services-in-dubai/",
+  },
   { label: "Storage Solutions in Dubai", href: "/storage-solutions-in-dubai/" },
   { label: "Cargo Services in Dubai", href: "/cargo-services-in-dubai/" },
 ];

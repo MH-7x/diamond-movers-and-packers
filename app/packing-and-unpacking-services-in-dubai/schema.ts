@@ -1,48 +1,49 @@
 // JSON-LD copied from diamond/packing-and-unpacking-services-in-dubai.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/packing-and-unpacking-services-in-dubai/#webpage",
-    "url": "https://diamondmoversandpackers.ae/packing-and-unpacking-services-in-dubai/",
+    "@id": `${site.url}/packing-and-unpacking-services-in-dubai/#webpage`,
+    "url": `${site.url}/packing-and-unpacking-services-in-dubai/`,
     "name": "Packing and Unpacking Services in Dubai | Diamond",
     "description": "Packing and unpacking services in Dubai. All materials included, fragile items crated, boxes taken away after. Fixed written quote, 055 8472004.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/packing-and-unpacking-services-dubai.webp"
+      "url": `${site.url}/images/packing-and-unpacking-services-dubai.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/packing-and-unpacking-services-in-dubai/#breadcrumb"
+      "@id": `${site.url}/packing-and-unpacking-services-in-dubai/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/packing-and-unpacking-services-in-dubai/#breadcrumb",
+    "@id": `${site.url}/packing-and-unpacking-services-in-dubai/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Services",
-        "item": "https://diamondmoversandpackers.ae/services/"
+        "item": `${site.url}/services/`
       },
       {
         "@type": "ListItem",
@@ -54,13 +55,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/packing-and-unpacking-services-in-dubai/#service",
+    "@id": `${site.url}/packing-and-unpacking-services-in-dubai/#service`,
     "name": "Packing and Unpacking Services in Dubai",
     "serviceType": "Packing and unpacking",
     "description": "Professional packing and unpacking in Dubai, including full and partial packing, fragile and artwork protection, labelling by room, unpacking, room setup and removal of packing waste.",
-    "url": "https://diamondmoversandpackers.ae/packing-and-unpacking-services-in-dubai/",
+    "url": `${site.url}/packing-and-unpacking-services-in-dubai/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "City",
@@ -122,7 +123,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/packing-and-unpacking-services-in-dubai/#faq",
+    "@id": `${site.url}/packing-and-unpacking-services-in-dubai/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

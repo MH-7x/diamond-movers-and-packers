@@ -679,8 +679,7 @@ export default function Page({
               crew and the office.
             </li>
             <li>
-              <strong>Open 7:00 AM to 11:00 PM daily</strong>, enquiries
-              answered 24/7.
+              <strong>Available 24/7</strong> for enquiries and quotes.
             </li>
           </ul>
         </Chapter>

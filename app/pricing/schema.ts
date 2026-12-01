@@ -1,37 +1,38 @@
 // Pricing page JSON-LD. FAQ entries are copied from the pages they come from.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/pricing/#webpage",
-    "url": "https://diamondmoversandpackers.ae/pricing/",
+    "@id": `${site.url}/pricing/#webpage`,
+    "url": `${site.url}/pricing/`,
     "name": "Moving Prices in Dubai | Diamond Movers and Packers",
     "description": "As a planning guide, most Dubai moves fall between AED 650 and AED 6,500. Your price is confirmed in writing after a free survey.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/pricing/#breadcrumb"
+      "@id": `${site.url}/pricing/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/pricing/#breadcrumb",
+    "@id": `${site.url}/pricing/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
@@ -43,7 +44,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/pricing/#faq",
+    "@id": `${site.url}/pricing/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

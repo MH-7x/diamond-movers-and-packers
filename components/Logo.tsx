@@ -1,24 +1,24 @@
-import Image from "next/image";
-import { imageExists } from "@/lib/images";
 import { site } from "@/lib/site-config";
 
-const FILE = "diamond-movers-and-packers-logo.webp";
-
-/** Shows a text wordmark until the client's logo file is added. */
-export function Logo() {
+/** Brand logo. Use "light" on dark backgrounds and "dark" on white. */
+export function Logo({
+  tone = "dark",
+  className = "h-10 md:h-11",
+}: {
+  tone?: "dark" | "light";
+  className?: string;
+}) {
   return (
-    <a href="/" className="inline-flex min-h-12 items-center gap-3">
-      {imageExists(FILE) ? (
-        <Image src={`/images/${FILE}`} alt={site.name} width={144} height={48} loading="eager" />
-      ) : (
-        <>
-          <span aria-hidden="true" className="ml-1 size-5 shrink-0 rotate-45 bg-primary" />
-          <span className="font-heading text-lg leading-tight font-semibold">
-            Diamond
-            <span className="block text-xs">Movers and Packers</span>
-          </span>
-        </>
-      )}
+    <a href="/" className="inline-flex min-h-12 items-center" aria-label={site.name}>
+      {/* eslint-disable-next-line @next/next/no-img-element -- SVG logo, nothing to optimise */}
+      <img
+        src={tone === "light" ? "/images/logo-white.svg" : "/images/logo.svg"}
+        alt={site.name}
+        width={tone === "light" ? 1602 : 2159}
+        height={tone === "light" ? 390 : 525}
+        className={`w-auto ${className}`}
+        fetchPriority="high"
+      />
     </a>
   );
 }

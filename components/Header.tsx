@@ -43,6 +43,8 @@ function Summary({ children }: { children: React.ReactNode }) {
 }
 
 /** Rendered by each page so the active nav item can be marked without client code. */
+const socialNames = ["facebook", "instagram"] as const;
+
 export function Header({
   current,
   quoteHref = "/#quote",
@@ -50,31 +52,49 @@ export function Header({
   current?: NavSection;
   quoteHref?: string;
 }) {
+  // Icons appear once the profile URLs are filled in site-config.
+  const socials = socialNames.flatMap((name) =>
+    site.socials[name] ? ([[name, site.socials[name]]] as const) : [],
+  );
   const isCurrent = (href: string) => (href === current ? "page" : undefined);
 
   return (
     <header className="relative z-20 bg-white lg:sticky lg:-top-12">
       <div className="bg-black text-sm text-white [--focus:var(--color-accent)]">
-        <div className="wrap flex flex-wrap items-center justify-between gap-x-6">
-          <a
-            href={telUrl}
-            className="inline-flex min-h-12 items-center gap-2 font-semibold hover:text-primary"
-          >
-            <Icon name="phone" className="size-4 text-primary" />
-            {site.phoneDisplay}
-          </a>
-          <p className="max-xs:hidden">Open daily {site.hoursDisplay}</p>
-          <div className="flex items-center gap-6 max-lg:hidden">
-            <p>
-              {site.street}, {site.city}
-            </p>
+        <div className="wrap flex items-center justify-between gap-x-4">
+          <div className="flex items-center gap-x-5">
+            <a
+              href={telUrl}
+              className="inline-flex min-h-12 items-center gap-2 font-semibold hover:text-primary"
+            >
+              <Icon name="phone" className="size-4 text-primary" />
+              {site.phoneDisplay}
+            </a>
             <a
               href={whatsappUrl}
               className="inline-flex min-h-12 items-center gap-2 font-semibold hover:text-primary"
             >
               <Icon name="whatsapp" className="size-4 text-primary" />
-              WhatsApp
+              <span className="">WhatsApp</span>
             </a>
+          </div>
+          <div className="flex items-center gap-x-5">
+            <p className="max-sm:hidden">We Are Available 24 / 7</p>
+            {socials.length > 0 && (
+              <ul className="flex items-center">
+                {socials.map(([name, url]) => (
+                  <li key={name}>
+                    <a
+                      href={url!}
+                      aria-label={`Diamond Movers on ${name}`}
+                      className="flex size-12 items-center justify-center hover:text-primary"
+                    >
+                      <Icon name={name} className="size-5" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         </div>
       </div>
@@ -154,10 +174,10 @@ export function Header({
             <button
               type="button"
               popoverTarget="site-menu"
-              className="btn btn-dark cursor-pointer lg:hidden"
+              className="btn btn-dark cursor-pointer px-3 lg:hidden"
             >
-              <Icon name="menu" />
-              Menu
+              <Icon name="menu" className="size-6" />
+              <span className="sr-only">Menu</span>
             </button>
           </div>
         </div>

@@ -1,54 +1,55 @@
 // JSON-LD from diamond/movers-and-packers-in-muweilah-sharjah.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-muweilah-sharjah/#webpage",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-muweilah-sharjah/",
+    "@id": `${site.url}/movers-and-packers-in-muweilah-sharjah/#webpage`,
+    "url": `${site.url}/movers-and-packers-in-muweilah-sharjah/`,
     "name": "Movers and Packers in Muweilah Sharjah | Diamond",
     "description": "Need movers and packers in Muweilah Sharjah? Apartments, Al Zahia villas, shops and warehouses, all handled by one crew. Fixed written quote.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/movers-in-muweilah-sharjah.webp"
+      "url": `${site.url}/images/movers-in-muweilah-sharjah.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-muweilah-sharjah/#breadcrumb"
+      "@id": `${site.url}/movers-and-packers-in-muweilah-sharjah/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-muweilah-sharjah/#breadcrumb",
+    "@id": `${site.url}/movers-and-packers-in-muweilah-sharjah/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Areas We Serve",
-        "item": "https://diamondmoversandpackers.ae/areas-we-serve/"
+        "item": `${site.url}/areas-we-serve/`
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Movers and Packers in Sharjah",
-        "item": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/"
+        "item": `${site.url}/movers-and-packers-in-sharjah/`
       },
       {
         "@type": "ListItem",
@@ -60,13 +61,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-muweilah-sharjah/#service",
+    "@id": `${site.url}/movers-and-packers-in-muweilah-sharjah/#service`,
     "name": "Movers and Packers in Muweilah, Sharjah",
     "serviceType": "Moving and packing services",
     "description": "Apartment, villa, shop and warehouse moving in Muweilah, Sharjah, covering Muwaileh Commercial, Al Mamsha, Al Zahia and the Industrial Area 15 and 17 surrounds, with permit and unloading coordination.",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-muweilah-sharjah/",
+    "url": `${site.url}/movers-and-packers-in-muweilah-sharjah/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "Place",
@@ -139,7 +140,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-muweilah-sharjah/#faq",
+    "@id": `${site.url}/movers-and-packers-in-muweilah-sharjah/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

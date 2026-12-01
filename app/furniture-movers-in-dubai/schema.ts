@@ -1,48 +1,49 @@
 // JSON-LD copied from diamond/furniture-movers-in-dubai.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/furniture-movers-in-dubai/#webpage",
-    "url": "https://diamondmoversandpackers.ae/furniture-movers-in-dubai/",
+    "@id": `${site.url}/furniture-movers-in-dubai/#webpage`,
+    "url": `${site.url}/furniture-movers-in-dubai/`,
     "name": "Furniture Movers in Dubai | Diamond Movers & Packers",
     "description": "Furniture movers in Dubai for single items or a full house. Dismantling, wrapping and reassembly included. From AED 140. Call 055 8472004.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/furniture-movers-dubai.webp"
+      "url": `${site.url}/images/furniture-movers-dubai.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/furniture-movers-in-dubai/#breadcrumb"
+      "@id": `${site.url}/furniture-movers-in-dubai/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/furniture-movers-in-dubai/#breadcrumb",
+    "@id": `${site.url}/furniture-movers-in-dubai/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Services",
-        "item": "https://diamondmoversandpackers.ae/services/"
+        "item": `${site.url}/services/`
       },
       {
         "@type": "ListItem",
@@ -54,13 +55,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/furniture-movers-in-dubai/#service",
+    "@id": `${site.url}/furniture-movers-in-dubai/#service`,
     "name": "Furniture Movers in Dubai",
     "serviceType": "Furniture moving",
     "description": "Furniture moving in Dubai for single items, part loads and full households, including dismantling, protective wrapping, transport, reassembly and installation.",
-    "url": "https://diamondmoversandpackers.ae/furniture-movers-in-dubai/",
+    "url": `${site.url}/furniture-movers-in-dubai/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "City",
@@ -122,7 +123,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/furniture-movers-in-dubai/#faq",
+    "@id": `${site.url}/furniture-movers-in-dubai/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

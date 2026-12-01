@@ -1,48 +1,49 @@
 // JSON-LD copied from diamond/cargo-services-in-dubai.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/cargo-services-in-dubai/#webpage",
-    "url": "https://diamondmoversandpackers.ae/cargo-services-in-dubai/",
+    "@id": `${site.url}/cargo-services-in-dubai/#webpage`,
+    "url": `${site.url}/cargo-services-in-dubai/`,
     "name": "Cargo Services in Dubai | Diamond Movers & Packers",
     "description": "Cargo services in Dubai for household and commercial shipments. Palletising, documentation and inter-emirate delivery. Call 055 8472004.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/cargo-services-dubai.webp"
+      "url": `${site.url}/images/cargo-services-dubai.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/cargo-services-in-dubai/#breadcrumb"
+      "@id": `${site.url}/cargo-services-in-dubai/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/cargo-services-in-dubai/#breadcrumb",
+    "@id": `${site.url}/cargo-services-in-dubai/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Services",
-        "item": "https://diamondmoversandpackers.ae/services/"
+        "item": `${site.url}/services/`
       },
       {
         "@type": "ListItem",
@@ -54,13 +55,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/cargo-services-in-dubai/#service",
+    "@id": `${site.url}/cargo-services-in-dubai/#service`,
     "name": "Cargo Services in Dubai",
     "serviceType": "Cargo and freight forwarding",
     "description": "Cargo services in Dubai for household goods and commercial shipments, including palletising, protective packing, documentation support, inter-emirate delivery and onward freight handling.",
-    "url": "https://diamondmoversandpackers.ae/cargo-services-in-dubai/",
+    "url": `${site.url}/cargo-services-in-dubai/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "City",
@@ -122,7 +123,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/cargo-services-in-dubai/#faq",
+    "@id": `${site.url}/cargo-services-in-dubai/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

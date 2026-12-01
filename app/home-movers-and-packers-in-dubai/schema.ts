@@ -1,48 +1,49 @@
 // JSON-LD copied from diamond/home-movers-and-packers-in-dubai.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/home-movers-and-packers-in-dubai/#webpage",
-    "url": "https://diamondmoversandpackers.ae/home-movers-and-packers-in-dubai/",
+    "@id": `${site.url}/home-movers-and-packers-in-dubai/#webpage`,
+    "url": `${site.url}/home-movers-and-packers-in-dubai/`,
     "name": "Home Movers and Packers in Dubai | Diamond Movers",
     "description": "Looking for home movers and packers in Dubai? Fixed written quotes, trained crews and goods-in-transit cover. Call 055 8472004 for a free survey.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/home-movers-and-packers-dubai.webp"
+      "url": `${site.url}/images/home-movers-and-packers-dubai.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/home-movers-and-packers-in-dubai/#breadcrumb"
+      "@id": `${site.url}/home-movers-and-packers-in-dubai/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/home-movers-and-packers-in-dubai/#breadcrumb",
+    "@id": `${site.url}/home-movers-and-packers-in-dubai/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Services",
-        "item": "https://diamondmoversandpackers.ae/services/"
+        "item": `${site.url}/services/`
       },
       {
         "@type": "ListItem",
@@ -54,13 +55,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/home-movers-and-packers-in-dubai/#service",
+    "@id": `${site.url}/home-movers-and-packers-in-dubai/#service`,
     "name": "Home Movers and Packers in Dubai",
     "serviceType": "Home moving and packing",
     "description": "Home moving and packing in Dubai for houses, townhouses and family residences, including full packing, furniture dismantling, transport, reassembly and temporary storage.",
-    "url": "https://diamondmoversandpackers.ae/home-movers-and-packers-in-dubai/",
+    "url": `${site.url}/home-movers-and-packers-in-dubai/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "City",
@@ -122,7 +123,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/home-movers-and-packers-in-dubai/#faq",
+    "@id": `${site.url}/home-movers-and-packers-in-dubai/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

@@ -869,7 +869,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Everyday from" />
+          <HoursContact lead="Available" />
         </Block>
 
         <Block title="Villa Moving Tips & Relocation Guide">

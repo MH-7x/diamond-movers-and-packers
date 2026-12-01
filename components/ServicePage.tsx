@@ -22,7 +22,16 @@ type Props = {
 };
 
 /** Hero, trust card, full-width content sections, then the quote form. */
-export function ServicePage({ path, crumbs, title, intro, image, band, searchParams, children }: Props) {
+export function ServicePage({
+  path,
+  crumbs,
+  title,
+  intro,
+  image,
+  band,
+  searchParams,
+  children,
+}: Props) {
   return (
     <>
       <Header current="/services/" quoteHref="#quote" />
@@ -41,13 +50,19 @@ export function ServicePage({ path, crumbs, title, intro, image, band, searchPar
 }
 
 /** The closing quote form with opening hours and phone beside it. */
-export function QuoteBand({ path, searchParams }: { path: string; searchParams: SearchParams }) {
+export function QuoteBand({
+  path,
+  searchParams,
+}: {
+  path: string;
+  searchParams: SearchParams;
+}) {
   return (
     <div className="bg-soft py-12">
       <div className="wrap grid items-start gap-9 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         <QuoteForm searchParams={searchParams} returnTo={path} />
         <div className="lg:sticky lg:top-24">
-          <HoursContact lead="Open daily" />
+          <HoursContact lead="We Are Available" />
           <CartonScene className="mx-auto mt-9 hidden w-64 lg:block" />
         </div>
       </div>

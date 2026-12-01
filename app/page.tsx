@@ -10,11 +10,10 @@ import { PhonePlate } from "@/components/PhonePlate";
 import { PriceRow, PriceTable } from "@/components/PriceTable";
 import { QuoteForm } from "@/components/forms/QuoteForm";
 import { Reviews } from "@/components/Reviews";
-import { SubjectIcon } from "@/components/Art";
+import { ArtIcon, SubjectIcon } from "@/components/Art";
 import { Section } from "@/components/Section";
 import { SiteImage } from "@/components/SiteImage";
 import { TrustBand } from "@/components/TrustBand";
-import { TrustLine } from "@/components/TrustLine";
 import {
   googleReviewsUrl,
   mapsPlaceUrl,
@@ -74,20 +73,26 @@ export default function Home({ searchParams }: PageProps<"/">) {
             <div className="absolute inset-0 max-lg:hidden lg:bg-linear-to-r lg:from-black lg:via-black/85 lg:to-black/40" />
           </div>
 
-          <div className="relative col-start-1 row-start-2 bg-black px-4 py-9 text-white [--focus:var(--color-accent)] md:px-6 lg:col-start-2 lg:row-start-1 lg:self-center lg:bg-transparent lg:px-0 lg:py-12">
-            <p className="eyebrow">Welcome to Diamond Movers and Packers</p>
-            <h1 id="hero-title">
-              Professional Movers and Packers in Dubai – Safe &amp; Stress-Free
-              Relocation
+          <div className="relative col-start-1 row-start-2 bg-soft px-4 py-9 text-ink md:px-6 lg:col-start-2 lg:row-start-1 lg:self-center lg:bg-transparent lg:px-0 lg:py-12 lg:text-white lg:[--focus:var(--color-accent)] lg:[--trust-icon:var(--color-primary)]">
+            <p className="eyebrow text-primary-text lg:text-primary">Welcome to Diamond Movers and Packers</p>
+            <h1 id="hero-title" className="max-sm:text-[1.75rem]">
+              Professional Movers and Packers in Dubai
+              <span className="max-sm:hidden">
+                {" "}
+                – Safe &amp; Stress-Free Relocation
+              </span>
             </h1>
             <p className="mt-4 max-w-[38rem] lg:text-lg">
               Moving in Dubai doesn&apos;t have to be stressful. As trusted
               movers in Dubai, we make every relocation smooth, safe, and
               hassle-free — whether you&apos;re moving from a high-rise in Dubai
               Marina, a villa in Arabian Ranches, or an office in Business Bay.
-              From careful packing to secure transport and on-time delivery, our
-              experienced team handles it all, so you can move with complete
-              peace of mind.
+              <span className="max-sm:hidden">
+                {" "}
+                From careful packing to secure transport and on-time delivery,
+                our experienced team handles it all, so you can move with
+                complete peace of mind.
+              </span>
             </p>
             <CtaBand className="mt-6">
               <a href="#prices" className="link xs:ml-2">
@@ -382,7 +387,6 @@ export default function Home({ searchParams }: PageProps<"/">) {
             <Icon name="whatsapp" />
             Schedule Your Move Today
           </a>
-          <TrustLine className="mt-4" />
         </Section>
 
         <Section labelledBy="solutions-title">
@@ -471,7 +475,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
           </div>
 
           <div className="mt-9 grid items-stretch gap-5 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-            <HoursContact lead="Everyday from" />
+            <HoursContact lead="Available" />
             <ul className="grid grid-cols-2 gap-5">
               <li className="on-dark flex flex-col justify-center rounded-card p-5">
                 <strong className="font-heading text-3xl font-bold">
@@ -623,7 +627,6 @@ export default function Home({ searchParams }: PageProps<"/">) {
             <Icon name="whatsapp" />
             Request Packing &amp; Moving Services
           </a>
-          <TrustLine className="mt-4" />
         </Section>
 
         <Section labelledBy="trust-title" tone="dark">
@@ -645,77 +648,101 @@ export default function Home({ searchParams }: PageProps<"/">) {
               </p>
             </div>
           </div>
-          <div className="mt-9 grid gap-0.5 bg-primary md:grid-cols-2 lg:grid-cols-4 [&>div]:bg-ink [&>div]:py-6 md:[&>div]:px-5">
-            <div>
-              <h3>Experienced &amp; Trained Moving Crew</h3>
-              <p className="mt-2">
+          <ul className="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <li className="rounded-card bg-elevated p-5">
+              <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
+                <ArtIcon name="crew" className="size-8" />
+              </span>
+              <h3 className="mt-4 text-lg">Experienced &amp; Trained Moving Crew</h3>
+              <p className="mt-2 text-sm text-white/80">
                 Our movers are trained to handle different types of relocations,
                 from small apartment moves to large villa and office projects.
                 Experience helps reduce mistakes and improve efficiency
                 throughout the moving process.
               </p>
-            </div>
-            <div>
-              <h3>Modern Fleet of Moving Trucks</h3>
-              <p className="mt-2">
+            </li>
+            <li className="rounded-card bg-elevated p-5">
+              <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
+                <ArtIcon name="truck" className="size-8" />
+              </span>
+              <h3 className="mt-4 text-lg">Modern Fleet of Moving Trucks</h3>
+              <p className="mt-2 text-sm text-white/80">
                 Reliable transportation is essential for a successful move. Our
                 fleet is maintained regularly and equipped to transport
                 furniture, appliances, office equipment, and household items
                 safely.
               </p>
-            </div>
-            <div>
-              <h3>Premium Packing Materials</h3>
-              <p className="mt-2">
+            </li>
+            <li className="rounded-card bg-elevated p-5">
+              <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
+                <ArtIcon name="boxes" className="size-8" />
+              </span>
+              <h3 className="mt-4 text-lg">Premium Packing Materials</h3>
+              <p className="mt-2 text-sm text-white/80">
                 Strong packing materials provide better protection during
                 transportation. We use moving blankets, protective wraps,
                 durable cartons, and other packing supplies designed to reduce
                 the risk of damage.
               </p>
-            </div>
-            <div>
-              <h3>Transparent Pricing With No Hidden Charges</h3>
-              <p className="mt-2">
+            </li>
+            <li className="rounded-card bg-elevated p-5">
+              <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
+                <ArtIcon name="price" className="size-8" />
+              </span>
+              <h3 className="mt-4 text-lg">Transparent Pricing With No Hidden Charges</h3>
+              <p className="mt-2 text-sm text-white/80">
                 Customers deserve clear and honest pricing. We provide detailed
                 moving estimates based on the size and requirements of the
                 relocation so there are no unexpected surprises.
               </p>
-            </div>
-            <div>
-              <h3>On-Time Moving &amp; Delivery</h3>
-              <p className="mt-2">
+            </li>
+            <li className="rounded-card bg-elevated p-5">
+              <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
+                <ArtIcon name="clock" className="size-8" />
+              </span>
+              <h3 className="mt-4 text-lg">On-Time Moving &amp; Delivery</h3>
+              <p className="mt-2 text-sm text-white/80">
                 Many moves depend on building schedules, lease agreements, and
                 office deadlines. Our team works according to agreed timelines
                 to help customers stay on schedule.
               </p>
-            </div>
-            <div>
-              <h3>Dedicated Customer Support</h3>
-              <p className="mt-2">
+            </li>
+            <li className="rounded-card bg-elevated p-5">
+              <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
+                <ArtIcon name="support" className="size-8" />
+              </span>
+              <h3 className="mt-4 text-lg">Dedicated Customer Support</h3>
+              <p className="mt-2 text-sm text-white/80">
                 Good communication makes moving easier. Our support team remains
                 available throughout the relocation process to answer questions
                 and provide updates when needed.
               </p>
-            </div>
-            <div>
-              <h3>Careful Handling of Fragile Items</h3>
-              <p className="mt-2">
+            </li>
+            <li className="rounded-card bg-elevated p-5">
+              <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
+                <ArtIcon name="fragile" className="size-8" />
+              </span>
+              <h3 className="mt-4 text-lg">Careful Handling of Fragile Items</h3>
+              <p className="mt-2 text-sm text-white/80">
                 Fragile belongings require extra attention. Glassware,
                 electronics, artwork, mirrors, and decorative items are packed
                 and handled using methods designed to improve protection during
                 transportation.
               </p>
-            </div>
-            <div>
-              <h3>Customised Relocation Plans</h3>
-              <p className="mt-2">
+            </li>
+            <li className="rounded-card bg-elevated p-5">
+              <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
+                <ArtIcon name="clipboard" className="size-8" />
+              </span>
+              <h3 className="mt-4 text-lg">Customised Relocation Plans</h3>
+              <p className="mt-2 text-sm text-white/80">
                 Every relocation is different. We create moving plans based on
                 property size, access requirements, moving distance, special
                 items, and customer preferences to ensure a more organised
                 experience.
               </p>
-            </div>
-          </div>
+            </li>
+          </ul>
         </Section>
 
         <Section labelledBy="reviews-title" tone="soft">
@@ -1119,7 +1146,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-al-majaz-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Movers in Al Majaz
                 </a>
@@ -1127,7 +1154,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-al-nahda-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Al Nahda
                 </a>
@@ -1135,7 +1162,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-al-khan-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Al Khan
                 </a>
@@ -1143,7 +1170,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-al-taawun-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Al Taawun
                 </a>
@@ -1151,7 +1178,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-al-qasimia-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Al Qasimia
                 </a>
@@ -1159,7 +1186,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-muweilah-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Muweilah
                 </a>
@@ -1167,7 +1194,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-university-city-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   University City
                 </a>
@@ -1175,7 +1202,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-al-mamzar-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Al Mamzar
                 </a>
@@ -1183,7 +1210,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-al-suyoh-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Al Suyoh
                 </a>
@@ -1191,7 +1218,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-tilal-city-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Tilal City
                 </a>
@@ -1199,7 +1226,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-aljada-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Aljada
                 </a>
@@ -1207,7 +1234,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <li>
                 <a
                   href="/movers-and-packers-in-al-rahmaniya-sharjah/"
-                  className="btn w-full h-full justify-start bg-white hover:bg-soft"
+                  className="btn h-full w-full justify-start bg-white text-ink hover:bg-soft"
                 >
                   Al Rahmaniya
                 </a>
@@ -1244,7 +1271,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               </Step>
             </FiveStepProcess>
           </div>
-          <HoursContact lead="Everyday from" className="mt-9" />
+          <HoursContact lead="Available" className="mt-9" />
         </Section>
 
         <Section id="prices" labelledBy="prices-title">
@@ -1419,7 +1446,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               </p>
             </div>
           </div>
-          <HoursContact lead="Everyday from" className="mt-6" />
+          <HoursContact lead="Available" className="mt-6" />
         </Section>
 
         <Section labelledBy="furniture-title" tone="soft">
@@ -1638,7 +1665,6 @@ export default function Home({ searchParams }: PageProps<"/">) {
           <a href="/contacts/" className="btn btn-primary mt-6 max-xs:w-full">
             Get a Free Moving Quote
           </a>
-          <TrustLine className="mt-4" />
 
           <div className="on-dark mt-12 grid items-center gap-9 rounded-card p-5 md:p-9 lg:grid-cols-2">
             <SiteImage
@@ -1661,7 +1687,6 @@ export default function Home({ searchParams }: PageProps<"/">) {
                 Request a Free Moving Quote
               </p>
               <PhonePlate large />
-              <TrustLine className="mt-4" />
             </div>
           </div>
         </Section>
@@ -1796,7 +1821,6 @@ export default function Home({ searchParams }: PageProps<"/">) {
             <div>
               <h2 id="faq-title">FAQs</h2>
               <PhonePlate large className="mt-5" />
-              <TrustLine className="mt-4" />
             </div>
             <FaqList>
               <Faq question="How much do movers and packers cost in Dubai?">
@@ -1900,7 +1924,6 @@ export default function Home({ searchParams }: PageProps<"/">) {
                 Contact us today to discuss your move and receive a free
                 quotation.
               </p>
-              <TrustLine className="mt-4" />
             </div>
             <div className="grid content-start gap-x-6 gap-y-6 md:grid-cols-2">
               <div className={`${darkCard} md:col-span-2`}>

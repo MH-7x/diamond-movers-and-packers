@@ -1,54 +1,55 @@
 // JSON-LD from diamond/movers-and-packers-in-al-rahmaniya-sharjah.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-rahmaniya-sharjah/#webpage",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-rahmaniya-sharjah/",
+    "@id": `${site.url}/movers-and-packers-in-al-rahmaniya-sharjah/#webpage`,
+    "url": `${site.url}/movers-and-packers-in-al-rahmaniya-sharjah/`,
     "name": "Villa Movers in Al Rahmaniya Sharjah | Diamond",
     "description": "Villa movers in Al Rahmaniya Sharjah. Three to seven bedroom family homes, full-day crews, garden furniture handled. Fixed written quote.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/movers-in-al-rahmaniya-sharjah.webp"
+      "url": `${site.url}/images/movers-in-al-rahmaniya-sharjah.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-rahmaniya-sharjah/#breadcrumb"
+      "@id": `${site.url}/movers-and-packers-in-al-rahmaniya-sharjah/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-rahmaniya-sharjah/#breadcrumb",
+    "@id": `${site.url}/movers-and-packers-in-al-rahmaniya-sharjah/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Areas We Serve",
-        "item": "https://diamondmoversandpackers.ae/areas-we-serve/"
+        "item": `${site.url}/areas-we-serve/`
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Movers and Packers in Sharjah",
-        "item": "https://diamondmoversandpackers.ae/movers-and-packers-in-sharjah/"
+        "item": `${site.url}/movers-and-packers-in-sharjah/`
       },
       {
         "@type": "ListItem",
@@ -60,13 +61,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-rahmaniya-sharjah/#service",
+    "@id": `${site.url}/movers-and-packers-in-al-rahmaniya-sharjah/#service`,
     "name": "Villa Movers and Packers in Al Rahmaniya, Sharjah",
     "serviceType": "Moving and packing services",
     "description": "Villa and townhouse moving in Al Rahmaniya, Sharjah, covering the Al Rahmaniya 1 to 10 sub-communities, Mezairah, Al Malha and Shaghrafa, with full-day crews, garden furniture handling and multi-floor carries.",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-rahmaniya-sharjah/",
+    "url": `${site.url}/movers-and-packers-in-al-rahmaniya-sharjah/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "Place",
@@ -132,7 +133,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-al-rahmaniya-sharjah/#faq",
+    "@id": `${site.url}/movers-and-packers-in-al-rahmaniya-sharjah/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

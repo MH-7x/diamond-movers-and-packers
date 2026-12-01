@@ -317,7 +317,7 @@ export default function Page() {
               Phone: <a href={telUrl}>{site.phoneDisplay}</a>
             </p>
             <p>
-              Website: <a href="/">https://diamondmoversandpackers.ae/</a>
+              Website: <a href="/">{site.url}/</a>
             </p>
             <p>
               You may also contact us through our{" "}

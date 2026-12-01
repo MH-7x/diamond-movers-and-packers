@@ -1,48 +1,49 @@
 // JSON-LD from diamond/movers-and-packers-in-arabian-ranches.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-arabian-ranches/#webpage",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-arabian-ranches/",
+    "@id": `${site.url}/movers-and-packers-in-arabian-ranches/#webpage`,
+    "url": `${site.url}/movers-and-packers-in-arabian-ranches/`,
     "name": "Movers and Packers in Arabian Ranches | Diamond",
     "description": "Movers and packers in Arabian Ranches. Villa moves with garden furniture, full-day crews and community permits handled. Fixed written quote.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/movers-in-arabian-ranches.webp"
+      "url": `${site.url}/images/movers-in-arabian-ranches.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-arabian-ranches/#breadcrumb"
+      "@id": `${site.url}/movers-and-packers-in-arabian-ranches/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-arabian-ranches/#breadcrumb",
+    "@id": `${site.url}/movers-and-packers-in-arabian-ranches/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Areas We Serve",
-        "item": "https://diamondmoversandpackers.ae/areas-we-serve/"
+        "item": `${site.url}/areas-we-serve/`
       },
       {
         "@type": "ListItem",
@@ -54,13 +55,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-arabian-ranches/#service",
+    "@id": `${site.url}/movers-and-packers-in-arabian-ranches/#service`,
     "name": "Movers and Packers in Arabian Ranches",
     "serviceType": "Moving and packing services",
     "description": "Villa moving in Arabian Ranches, including garden and outdoor furniture, store room and garage clearance, multi-floor carries and community permit coordination.",
-    "url": "https://diamondmoversandpackers.ae/movers-and-packers-in-arabian-ranches/",
+    "url": `${site.url}/movers-and-packers-in-arabian-ranches/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "Place",
@@ -126,7 +127,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/movers-and-packers-in-arabian-ranches/#faq",
+    "@id": `${site.url}/movers-and-packers-in-arabian-ranches/#faq`,
     "mainEntity": [
       {
         "@type": "Question",

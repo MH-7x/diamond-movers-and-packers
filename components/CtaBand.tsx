@@ -7,10 +7,12 @@ type Props = {
   /** Wording of the WhatsApp button; pages vary it. */
   label?: string;
   className?: string;
+  /** The trust icons sit under the first call to action on a page only. */
+  trust?: boolean;
   children?: React.ReactNode;
 };
 
-export function CtaBand({ label = "Get a Free Quote", className = "", children }: Props) {
+export function CtaBand({ label = "Get a Free Quote", className = "", trust = true, children }: Props) {
   return (
     <div className={className}>
       <div className="flex flex-col gap-3 xs:flex-row xs:flex-wrap xs:items-center">
@@ -24,7 +26,7 @@ export function CtaBand({ label = "Get a Free Quote", className = "", children }
         </a>
         {children}
       </div>
-      <TrustLine className="mt-4" />
+      {trust && <TrustLine className="mt-4" />}
     </div>
   );
 }

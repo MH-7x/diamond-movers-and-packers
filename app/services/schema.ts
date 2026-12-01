@@ -1,42 +1,43 @@
 // JSON-LD copied from diamond/services.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "@id": "https://diamondmoversandpackers.ae/services/#webpage",
-    "url": "https://diamondmoversandpackers.ae/services/",
+    "@id": `${site.url}/services/#webpage`,
+    "url": `${site.url}/services/`,
     "name": "Moving and Packing Services in Dubai | Diamond",
     "description": "All Diamond Movers and Packers services in Dubai and Sharjah: home, villa, apartment, office, furniture, packing, storage and cargo. 055 8472004.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/moving-services-dubai-overview.webp"
+      "url": `${site.url}/images/moving-services-dubai-overview.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/services/#breadcrumb"
+      "@id": `${site.url}/services/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/services/#breadcrumb",
+    "@id": `${site.url}/services/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
@@ -48,13 +49,13 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://diamondmoversandpackers.ae/services/#service",
+    "@id": `${site.url}/services/#service`,
     "name": "Moving and Packing Services in Dubai",
     "serviceType": "Moving and packing services",
     "description": "The full range of Diamond Movers and Packers services across Dubai and Sharjah, covering home, villa, apartment and office relocation, furniture moving, packing and unpacking, storage and cargo.",
-    "url": "https://diamondmoversandpackers.ae/services/",
+    "url": `${site.url}/services/`,
     "provider": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "areaServed": {
       "@type": "City",

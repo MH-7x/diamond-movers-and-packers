@@ -132,8 +132,8 @@ function ContactDesk({ office }: { office?: boolean }) {
             <Icon name="clock" className="size-6" />
           </span>
           <p>
-            <span className="desk-label">Open daily</span>
-            <span className="desk-value">{site.hoursDisplay}</span>
+            <span className="desk-label">Available</span>
+            <span className="desk-value">24 / 7</span>
           </p>
         </div>
       </div>
@@ -144,9 +144,6 @@ function ContactDesk({ office }: { office?: boolean }) {
             <address className="not-italic">
               {site.street}, {site.city}, {site.countryName}
             </address>
-            <p className="text-sm">
-              Licensed and insured · Since {site.founded}
-            </p>
           </div>
           <a href={mapsPlaceUrl} className="btn btn-primary">
             Get directions on Google Maps

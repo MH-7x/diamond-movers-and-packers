@@ -1,42 +1,43 @@
 // JSON-LD from diamond/contacts.md.
 // FAQ text must stay identical to the visible FAQ text in page.tsx.
 // Update the dates when the site goes live or the page changes.
+import { site } from "@/lib/site-config";
 
 export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    "@id": "https://diamondmoversandpackers.ae/contacts/#webpage",
-    "url": "https://diamondmoversandpackers.ae/contacts/",
+    "@id": `${site.url}/contacts/#webpage`,
+    "url": `${site.url}/contacts/`,
     "name": "Contact Diamond Movers and Packers | 055 8472004",
     "description": "Contact Diamond Movers and Packers for a free moving quote in Dubai or Sharjah. Call or WhatsApp 055 8472004. Open daily 7:00 AM to 11:00 PM.",
     "isPartOf": {
-      "@id": "https://diamondmoversandpackers.ae/#website"
+      "@id": `${site.url}/#website`
     },
     "about": {
-      "@id": "https://diamondmoversandpackers.ae/#organization"
+      "@id": `${site.url}/#organization`
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://diamondmoversandpackers.ae/images/contact-diamond-movers-and-packers.webp"
+      "url": `${site.url}/images/contact-diamond-movers-and-packers.webp`
     },
     "inLanguage": "en",
-    "datePublished": "2026-11-29",
-    "dateModified": "2026-11-29",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     "breadcrumb": {
-      "@id": "https://diamondmoversandpackers.ae/contacts/#breadcrumb"
+      "@id": `${site.url}/contacts/#breadcrumb`
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://diamondmoversandpackers.ae/contacts/#breadcrumb",
+    "@id": `${site.url}/contacts/#breadcrumb`,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://diamondmoversandpackers.ae/"
+        "item": `${site.url}/`
       },
       {
         "@type": "ListItem",
@@ -48,7 +49,7 @@ export const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://diamondmoversandpackers.ae/contacts/#faq",
+    "@id": `${site.url}/contacts/#faq`,
     "mainEntity": [
       {
         "@type": "Question",
