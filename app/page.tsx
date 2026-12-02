@@ -74,25 +74,23 @@ export default function Home({ searchParams }: PageProps<"/">) {
           </div>
 
           <div className="relative col-start-1 row-start-2 bg-soft px-4 py-9 text-ink md:px-6 lg:col-start-2 lg:row-start-1 lg:self-center lg:bg-transparent lg:px-0 lg:py-12 lg:text-white lg:[--focus:var(--color-accent)] lg:[--trust-icon:var(--color-primary)]">
-            <p className="eyebrow text-primary-text lg:text-primary">Welcome to Diamond Movers and Packers</p>
+            <p className="eyebrow text-primary-text lg:text-primary">
+              Welcome to Diamond Movers and Packers
+            </p>
             <h1 id="hero-title" className="max-sm:text-[1.75rem]">
               Professional Movers and Packers in Dubai
-              <span className="max-sm:hidden">
-                {" "}
-                – Safe &amp; Stress-Free Relocation
-              </span>
             </h1>
-            <p className="mt-4 max-w-[38rem] lg:text-lg">
+            <p className="mt-4 max-w-[38rem] ">
               Moving in Dubai doesn&apos;t have to be stressful. As trusted
               movers in Dubai, we make every relocation smooth, safe, and
               hassle-free — whether you&apos;re moving from a high-rise in Dubai
               Marina, a villa in Arabian Ranches, or an office in Business Bay.
-              <span className="max-sm:hidden">
+              <p className="">
                 {" "}
                 From careful packing to secure transport and on-time delivery,
                 our experienced team handles it all, so you can move with
                 complete peace of mind.
-              </span>
+              </p>
             </p>
             <CtaBand className="mt-6">
               <a href="#prices" className="link xs:ml-2">
@@ -653,7 +651,9 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
                 <ArtIcon name="crew" className="size-8" />
               </span>
-              <h3 className="mt-4 text-lg">Experienced &amp; Trained Moving Crew</h3>
+              <h3 className="mt-4 text-lg">
+                Experienced &amp; Trained Moving Crew
+              </h3>
               <p className="mt-2 text-sm text-white/80">
                 Our movers are trained to handle different types of relocations,
                 from small apartment moves to large villa and office projects.
@@ -689,7 +689,9 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
                 <ArtIcon name="price" className="size-8" />
               </span>
-              <h3 className="mt-4 text-lg">Transparent Pricing With No Hidden Charges</h3>
+              <h3 className="mt-4 text-lg">
+                Transparent Pricing With No Hidden Charges
+              </h3>
               <p className="mt-2 text-sm text-white/80">
                 Customers deserve clear and honest pricing. We provide detailed
                 moving estimates based on the size and requirements of the
@@ -722,7 +724,9 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <span className="flex size-12 items-center justify-center rounded-btn bg-primary text-ink">
                 <ArtIcon name="fragile" className="size-8" />
               </span>
-              <h3 className="mt-4 text-lg">Careful Handling of Fragile Items</h3>
+              <h3 className="mt-4 text-lg">
+                Careful Handling of Fragile Items
+              </h3>
               <p className="mt-2 text-sm text-white/80">
                 Fragile belongings require extra attention. Glassware,
                 electronics, artwork, mirrors, and decorative items are packed

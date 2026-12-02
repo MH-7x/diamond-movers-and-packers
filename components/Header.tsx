@@ -81,7 +81,7 @@ export function Header({
           <div className="flex items-center gap-x-5">
             <p className="max-sm:hidden">We Are Available 24 / 7</p>
             {socials.length > 0 && (
-              <ul className="flex items-center">
+              <ul className="flex items-center max-sm:hidden">
                 {socials.map(([name, url]) => (
                   <li key={name}>
                     <a

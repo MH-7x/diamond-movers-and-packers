@@ -8,7 +8,11 @@ import { rootGraph } from "@/lib/schema";
 import { site } from "@/lib/site-config";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+  display: "swap",
+});
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -29,8 +33,16 @@ export const metadata: Metadata = {
     "max-video-preview": -1,
   },
   icons: {
-    icon: [{ url: "/icons/favicon-32x32.png", sizes: "32x32", type: "image/png" }],
-    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    icon: [
+      { url: "/icons/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [
+      {
+        url: "/icons/apple-touch-icon.png",
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
   },
   manifest: "/manifest.webmanifest",
   openGraph: {
@@ -48,7 +60,12 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" dir="ltr" className={`${inter.variable} ${poppins.variable}`}>
+    <html
+      suppressHydrationWarning={true}
+      lang="en"
+      dir="ltr"
+      className={`${inter.variable} ${poppins.variable}`}
+    >
       <body className="font-sans antialiased max-md:pb-[calc(4.5rem+env(safe-area-inset-bottom))]">
         <a
           href="#main"
