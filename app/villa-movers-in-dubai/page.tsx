@@ -378,7 +378,6 @@ export default function Page({
             </Card>
           </Cards>
           <HoursContact
-            lead="Everyday from"
             prompt="Get Your Free Villa Moving Quote"
           />
         </Block>
@@ -730,7 +729,6 @@ export default function Page({
             usually done by an AC technician.
           </p>
           <HoursContact
-            lead="Everyday from"
             prompt="Get Your Free Villa Moving Quote"
           />
           <blockquote className="callout">
@@ -869,7 +867,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Available" />
+          <HoursContact />
         </Block>
 
         <Block title="Villa Moving Tips & Relocation Guide">

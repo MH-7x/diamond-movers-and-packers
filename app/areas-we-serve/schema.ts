@@ -163,7 +163,7 @@ export const schema = [
         "name": "What are your working hours?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our office is open Monday–Sunday, 7:00 AM – 11:00 PM, and our support team is available 24/7."
+          "text": "We are open 24 hours, Monday to Sunday."
         }
       },
       {

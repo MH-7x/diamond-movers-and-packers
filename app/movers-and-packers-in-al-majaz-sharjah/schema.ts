@@ -188,7 +188,7 @@ export const schema = [
         "name": "Can you move me at night or at the weekend?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We work from 7:00 AM to 11:00 PM every day, so evening and weekend slots are available. Some Al Majaz buildings restrict moves to set hours, so the building's approved window decides the start time."
+          "text": "We are open 24 hours, every day, so evening and weekend slots are available. Some Al Majaz buildings restrict moves to set hours, so the building's approved window decides the start time."
         }
       },
       {

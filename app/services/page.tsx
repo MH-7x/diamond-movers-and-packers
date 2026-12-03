@@ -289,7 +289,7 @@ export default function Page({ searchParams }: PageProps<"/services">) {
               Whether you’re moving locally or relocating to another emirate,
               our team can help with a solution that fits your needs.
             </p>
-            <HoursContact lead="Available" prompt="call to ask a question" />
+            <HoursContact prompt="call to ask a question" />
             <DataTable caption="Starting prices by service">
               <thead>
                 <tr>

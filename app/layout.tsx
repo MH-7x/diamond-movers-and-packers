@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { GoogleTagManager } from "@next/third-parties/google";
 import { Inter, Poppins } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
@@ -58,6 +59,9 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
+// Live builds only, so local development does not show up in your reports.
+const trackingEnabled = process.env.NODE_ENV === "production";
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -66,7 +70,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       dir="ltr"
       className={`${inter.variable} ${poppins.variable}`}
     >
+      {trackingEnabled && <GoogleTagManager gtmId={site.gtmId} />}
       <body className="font-sans antialiased max-md:pb-[calc(4.5rem+env(safe-area-inset-bottom))]">
+        {trackingEnabled && (
+          <noscript>
+            <iframe
+              src={`https://www.googletagmanager.com/ns.html?id=${site.gtmId}`}
+              title="Google Tag Manager"
+              height="0"
+              width="0"
+              style={{ display: "none", visibility: "hidden" }}
+            />
+          </noscript>
+        )}
         <a
           href="#main"
           className="btn btn-primary fixed top-2 left-2 z-50 -translate-y-24 focus:translate-y-0"

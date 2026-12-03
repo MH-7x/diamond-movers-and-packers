@@ -1,5 +1,5 @@
 import { submitQuote } from "@/app/actions/forms";
-import { movingTypes, site } from "@/lib/site-config";
+import { movingTypes } from "@/lib/site-config";
 import { ArtIcon } from "../Art";
 import { Field, FormShell, FormStart, type FormProps } from "./FormShell";
 import { PrivacyNote } from "./PrivacyNote";
@@ -65,8 +65,8 @@ export function QuoteForm({
                   Get My Free Quote
                 </button>
                 <p className="col-span-2 text-sm">
-                  All quotes are free with no obligation. We reply during
-                  opening hours, {site.hoursDisplay}.
+                  All quotes are free with no obligation. We are open 24
+                  hours.
                 </p>
                 <PrivacyNote />
               </form>

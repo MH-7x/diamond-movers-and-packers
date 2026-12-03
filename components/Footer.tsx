@@ -9,7 +9,7 @@ const link =
   "flex min-h-12 items-center text-sm text-white/80 hover:text-white hover:underline hover:decoration-primary hover:decoration-2 hover:underline-offset-4";
 const title = "mb-2 font-heading font-semibold text-white";
 
-const socialNames = ["facebook", "instagram"] as const;
+const socialNames = ["facebook", "instagram", "x", "pinterest"] as const;
 
 export function Footer() {
   const [mailbox, domain] = site.email.split("@");
@@ -144,7 +144,7 @@ export function Footer() {
           </ul>
           <p className="mt-2 flex items-center gap-2 text-sm text-white/80">
             <Icon name="clock" className="size-4 text-primary" />
-            Available 24 / 7
+            Open 24 Hours
           </p>
           {site.licenceNo && (
             <p className="mt-2 text-sm text-white/80">

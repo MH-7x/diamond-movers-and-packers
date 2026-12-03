@@ -23,7 +23,7 @@ const path = "/contacts/";
 export const metadata = pageMetadata({
   title: "Contact Diamond Movers and Packers | 055 8472004",
   description:
-    "Contact Diamond Movers and Packers for a free moving quote in Dubai or Sharjah. Call or WhatsApp 055 8472004. Open daily 7:00 AM to 11:00 PM.",
+    "Contact Diamond Movers and Packers for a free moving quote in Dubai or Sharjah. Call or WhatsApp 055 8472004. Open 24 Hours.",
   path,
   image: {
     url: "/images/contact-diamond-movers-and-packers.webp",
@@ -610,7 +610,7 @@ export default function Page({ searchParams }: PageProps<"/contacts">) {
               building or community; DEWA or SEWA connection and disconnection
               fees; storage if your dates do not line up.
             </p>
-            <HoursContact lead="Available" note="Enquiries answered 24/7" />
+            <HoursContact />
           </div>
         </section>
       </main>

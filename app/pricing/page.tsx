@@ -269,7 +269,7 @@ export default function Page({ searchParams }: PageProps<"/pricing">) {
               </ul>
             </div>
           </div>
-          <HoursContact lead="Available" className="mt-9" />
+          <HoursContact className="mt-9" />
         </Section>
 
         <Section labelledBy="factors-title" tone="soft">

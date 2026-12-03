@@ -410,7 +410,6 @@ export default function Page({
             </Card>
           </Cards>
           <HoursContact
-            lead="Everyday from"
             prompt="Request a Free Moving quote"
           />
         </Block>
@@ -843,7 +842,6 @@ export default function Page({
             wardrobes AED 100–400 per item.
           </p>
           <HoursContact
-            lead="Everyday from"
             prompt="Request a Free Furniture Moving Quote"
           />
           <blockquote className="callout">
@@ -932,7 +930,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Available" />
+          <HoursContact />
         </Block>
 
         <Block title="Furniture Moving Tips & Guides">

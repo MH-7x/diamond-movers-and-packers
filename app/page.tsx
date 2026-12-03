@@ -473,7 +473,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
           </div>
 
           <div className="mt-9 grid items-stretch gap-5 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-            <HoursContact lead="Available" />
+            <HoursContact />
             <ul className="grid grid-cols-2 gap-5">
               <li className="on-dark flex flex-col justify-center rounded-card p-5">
                 <strong className="font-heading text-3xl font-bold">
@@ -1275,7 +1275,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               </Step>
             </FiveStepProcess>
           </div>
-          <HoursContact lead="Available" className="mt-9" />
+          <HoursContact className="mt-9" />
         </Section>
 
         <Section id="prices" labelledBy="prices-title">
@@ -1450,7 +1450,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               </p>
             </div>
           </div>
-          <HoursContact lead="Available" className="mt-6" />
+          <HoursContact className="mt-6" />
         </Section>
 
         <Section labelledBy="furniture-title" tone="soft">
@@ -1810,7 +1810,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
               <p className="mt-1">Quality Moving Solutions</p>
             </div>
             <div className="rounded-card bg-elevated p-4">
-              <h4>24/7 Support</h4>
+              <h4>Open 24 Hours</h4>
               <p className="mt-1">Always Here to Help</p>
             </div>
             <div className="rounded-card bg-elevated p-4">

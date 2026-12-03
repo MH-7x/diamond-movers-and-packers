@@ -62,7 +62,7 @@ export function QuoteBand({
       <div className="wrap grid items-start gap-9 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         <QuoteForm searchParams={searchParams} returnTo={path} />
         <div className="lg:sticky lg:top-24">
-          <HoursContact lead="We Are Available" />
+          <HoursContact />
           <CartonScene className="mx-auto mt-9 hidden w-64 lg:block" />
         </div>
       </div>

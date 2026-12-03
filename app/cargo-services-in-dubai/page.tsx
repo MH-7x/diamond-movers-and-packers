@@ -371,7 +371,6 @@ export default function Page({
             </Card>
           </Cards>
           <HoursContact
-            lead="Everyday from"
             prompt="Request a Free Moving quote"
           />
         </Block>
@@ -848,7 +847,7 @@ export default function Page({
             minimum weights and volumes. Inter-emirate cargo is listed only as a
             per-truck add-on of AED 300–1,500, not as a per-kg tariff.
           </p>
-          <HoursContact lead="Available" prompt="Get a Free Cargo Quote" />
+          <HoursContact prompt="Get a Free Cargo Quote" />
           <blockquote className="callout">
             <p>
               <strong>Important Note:</strong> Every cargo project is different.
@@ -902,7 +901,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Available" />
+          <HoursContact />
         </Block>
 
         <Block title="Cargo Tips & Delivery Guide">

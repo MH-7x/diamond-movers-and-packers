@@ -356,7 +356,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Available" />
+          <HoursContact />
         </Block>
 
         <Block title="Home Moving Challenges in Dubai and How We Solve Them">
@@ -436,7 +436,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Available" />
+          <HoursContact />
         </Block>
 
         <Block title="Home Moving Services for Different Property Types">
@@ -922,7 +922,7 @@ export default function Page({
             the building, not to the mover). Check whether 5% VAT is included in
             any quote, because market quotes differ on this.
           </p>
-          <HoursContact lead="Available" />
+          <HoursContact />
           <blockquote className="callout">
             <p>
               <strong>Note:</strong> Every move is unique.{" "}

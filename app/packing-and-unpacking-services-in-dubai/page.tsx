@@ -481,7 +481,6 @@ export default function Page({
             </Card>
           </Cards>
           <HoursContact
-            lead="Everyday from"
             prompt="Request a Free Moving quote"
           />
         </Block>
@@ -950,7 +949,6 @@ export default function Page({
             listings.
           </p>
           <HoursContact
-            lead="Everyday from"
             prompt="Get a Free Packing Quote"
           />
           <blockquote className="callout">
@@ -1000,7 +998,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Available" />
+          <HoursContact />
         </Block>
 
         <Block title="Packing Tips & Moving Preparation Guide">

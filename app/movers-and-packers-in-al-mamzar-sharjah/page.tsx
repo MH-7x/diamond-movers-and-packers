@@ -658,7 +658,7 @@ export default function Page({
               crew and the office.
             </li>
             <li>
-              <strong>Available 24/7</strong> for enquiries and quotes.
+              <strong>Open 24 Hours</strong> for enquiries and quotes.
             </li>
           </ul>
         </Chapter>

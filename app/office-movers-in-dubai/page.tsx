@@ -409,7 +409,6 @@ export default function Page({
             </Card>
           </Cards>
           <HoursContact
-            lead="Everyday from"
             prompt="Request a Free Moving quote"
           />
         </Block>
@@ -679,7 +678,7 @@ export default function Page({
           <ul>
             <li>
               <strong>Move outside business hours.</strong> Evenings, Fridays
-              and weekends. We work 7:00 AM to 11:00 PM daily, so a
+              and weekends. We are open 24 hours, so a
               Thursday-night-to-Saturday turnaround is normal.
             </li>
             <li>
@@ -823,7 +822,6 @@ export default function Page({
             locations, curtains, and full unpacking and setup.
           </p>
           <HoursContact
-            lead="Everyday from"
             prompt="Request a Free Office Moving Quote"
           />
           <blockquote className="callout">
@@ -962,7 +960,7 @@ export default function Page({
               </p>
             </Card>
           </Cards>
-          <HoursContact lead="Available" />
+          <HoursContact />
         </Block>
 
         <Block title="Office Relocation Tips & Planning Guide">

@@ -10,7 +10,7 @@ export const schema = [
     "@id": `${site.url}/contacts/#webpage`,
     "url": `${site.url}/contacts/`,
     "name": "Contact Diamond Movers and Packers | 055 8472004",
-    "description": "Contact Diamond Movers and Packers for a free moving quote in Dubai or Sharjah. Call or WhatsApp 055 8472004. Open daily 7:00 AM to 11:00 PM.",
+    "description": "Contact Diamond Movers and Packers for a free moving quote in Dubai or Sharjah. Call or WhatsApp 055 8472004. Open 24 Hours.",
     "isPartOf": {
       "@id": `${site.url}/#website`
     },

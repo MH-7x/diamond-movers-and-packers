@@ -436,8 +436,7 @@ export default function Page({ searchParams }: PageProps<"/areas-we-serve">) {
               </Faq>
               <Faq question="What are your working hours?">
                 <p>
-                  Our office is open Monday–Sunday, 7:00 AM – 11:00 PM, and our
-                  support team is available 24/7.
+                  We are open 24 hours, Monday to Sunday.
                 </p>
               </Faq>
               <Faq question="Where is your office?">
@@ -477,7 +476,7 @@ export default function Page({ searchParams }: PageProps<"/areas-we-serve">) {
               <h2 id="office">Visit Our Office in Al Naba’a, Sharjah</h2>
               <address className="mt-4 not-italic">
                 {site.name}, {site.street}, {site.city}, {site.countryName}.
-                Open Monday–Sunday, {site.hoursDisplay}.
+                {site.hoursDisplay}, Monday–Sunday.
               </address>
               <div className="actions mt-5">
                 <a href={mapsPlaceUrl} className="btn btn-primary">

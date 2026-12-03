@@ -371,7 +371,7 @@ export default function Page({
             </Stop>
             <Stop title="Same-day and short-notice moves">
               <p>
-                We work 7:00 AM to 11:00 PM daily. If a handover moves or a
+                We are open 24 hours, every day. If a handover moves or a
                 tenancy ends sooner than planned, call us and we will tell you
                 honestly whether a crew and a lift slot can be arranged.
               </p>
@@ -817,7 +817,7 @@ export default function Page({
               crew and the office.
             </li>
             <li>
-              <strong>Available 24/7</strong> for enquiries and quotes.
+              <strong>Open 24 Hours</strong> for enquiries and quotes.
             </li>
           </ul>
         </Chapter>
@@ -903,7 +903,7 @@ export default function Page({
             </Faq>
             <Faq question="Can you move me at night or at the weekend?">
               <p>
-                We work from 7:00 AM to 11:00 PM every day, so evening and
+                We are open 24 hours, every day, so evening and
                 weekend slots are available. Some Al Majaz buildings restrict
                 moves to set hours, so the building&apos;s approved window
                 decides the start time.

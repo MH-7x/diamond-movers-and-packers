@@ -132,8 +132,8 @@ function ContactDesk({ office }: { office?: boolean }) {
             <Icon name="clock" className="size-6" />
           </span>
           <p>
-            <span className="desk-label">Available</span>
-            <span className="desk-value">24 / 7</span>
+            <span className="desk-label">Every day</span>
+            <span className="desk-value">{site.hoursDisplay}</span>
           </p>
         </div>
       </div>
