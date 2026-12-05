@@ -119,7 +119,7 @@ export const sitemapEntries: SitemapEntry[] = [
   },
   {
     path: "/movers-and-packers-in-al-khan-sharjah/",
-    lastmod: "2026-12-04",
+    lastmod: "2026-12-05",
     changefreq: "monthly",
     priority: 0.8,
     image: "movers-in-al-khan-sharjah.webp",
